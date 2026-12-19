@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Does attacking batting win IPL matches?</title>
+<style>
+  :root { color-scheme: light; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #f7f6f3; color: #1c1c1c;
+         font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  main { max-width: 860px; margin: 0 auto; padding: 48px 24px 72px; }
+  h1 { font-size: 32px; line-height: 1.2; margin: 0 0 8px; letter-spacing: -0.4px; }
+  .sub { color: #5c5c5c; margin: 0 0 32px; font-size: 17px; }
+  h2 { font-size: 20px; margin: 40px 0 12px; }
+  ul { padding-left: 20px; }
+  li { margin: 8px 0; }
+  figure { margin: 28px 0; background: #fff; border: 1px solid #e4e2dd; border-radius: 10px; padding: 12px; }
+  figure img { width: 100%; height: auto; display: block; }
+  figcaption { color: #5c5c5c; font-size: 14px; margin-top: 8px; }
+  .note { background: #fff; border-left: 3px solid #c8553d; padding: 12px 16px; margin: 24px 0; font-size: 15px; }
+  footer { margin-top: 48px; color: #6b6b6b; font-size: 14px; border-top: 1px solid #e4e2dd; padding-top: 16px; }
+  a { color: #1f4e79; }
+  code { background: #ecebe7; padding: 1px 5px; border-radius: 4px; font-size: 14px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Does attacking batting win IPL matches?</h1>
+  <p class="sub">1,243 matches and 295,732 deliveries of Indian Premier League cricket, 2008 to 2026</p>
+  
+  <div class="note">Every number on this page comes from a query in <code>sql/</code>, run on
+  ball-by-ball data for 1,243 IPL matches from Cricsheet.</div>
+
+  <h2>What the data says</h2>
+  <ul>
+    <li><strong>Batting first is a losing position.</strong> The side batting first won
+        45.6% of
+        1,195 decided matches.</li>
+    <li><strong>A big powerplay is worth a lot.</strong> Scoring under 45 in the first six overs won
+        36.3% of matches (n=493); scoring 60 or more won
+        63.4% (n=191).</li>
+    <li><strong>That holds after adjusting for the era.</strong> Against the season's own average,
+        15 or more runs below it won
+        22.7%; 15 or more above won
+        69.6%.</li>
+    <li><strong>Run rate and wickets are not substitutes.</strong> At 15 overs the slowest run-rate
+        quartile won 24.5% and the fastest 69.7%. Five or more
+        wickets down won 26.6%.</li>
+    <li><strong>Scoring has moved forward about a run and a half per over in the powerplay</strong>
+        since 2008-2014: 7.36 runs per over then,
+        8.79 now.</li>
+  </ul>
+
+  <h2>The charts</h2>
+  <figure><img src="img/fig1_phase_run_rate_by_season.png" alt="Runs per over by innings phase, every season."><figcaption>Runs per over by innings phase, every season.</figcaption></figure>
+  <figure><img src="img/fig2_win_rate_by_powerplay.png" alt="Win rate batting first, by powerplay score."><figcaption>Win rate batting first, by powerplay score.</figcaption></figure>
+  <figure><img src="img/fig3_win_rate_at_15_heatmap.png" alt="Win rate at the 15-over mark, by run rate and wickets lost."><figcaption>Win rate at the 15-over mark, by run rate and wickets lost.</figcaption></figure>
+  <figure><img src="img/fig4_death_over_specialists.png" alt="Death-over strike rates since 2018, 300-ball floor."><figcaption>Death-over strike rates since 2018, 300-ball floor.</figcaption></figure>
+  <figure><img src="img/fig5_team_death_overs.png" alt="Team death-over scoring, 2021 to 2026."><figcaption>Team death-over scoring, 2021 to 2026.</figcaption></figure>
+  <footer>
+    Ball-by-ball data: Cricsheet, ODC-By 1.0. The full analysis, the SQL and the method are in
+    <a href="https://github.com/JashanBansal007/ipl-batting-analysis">the repository</a>.
+  </footer>
+</main>
+</body>
+</html>
